@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Pro Snake - Speed Evolution</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <div class="stat">SCORE <span id="score">0</span></div>
+            <div class="stat">BEST <span id="highScore">0</span></div>
+        </div>
+        
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+        <div class="dpad">
+            <button class="btn up" id="upBtn">▲</button>
+            <div class="mid">
+                <button class="btn left" id="leftBtn">◀</button>
+                <button class="btn right" id="rightBtn">▶</button>
+            </div>
+            <button class="btn down" id="downBtn">▼</button>
+        </div>
+        
+        <button id="restart">RESTART</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

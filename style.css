@@ -1,0 +1,36 @@
+/* Core Layout */
+* { box-sizing: border-box; touch-action: none; user-select: none; }
+body { 
+    background: #0f172a; color: #f8fafc; font-family: 'Courier New', Courier, monospace;
+    display: flex; justify-content: center; align-items: center; 
+    height: 100vh; margin: 0; overflow: hidden;
+}
+
+.game-container { text-align: center; width: 100%; max-width: 420px; padding: 15px; }
+
+.header { 
+    display: flex; justify-content: space-between; margin-bottom: 10px; 
+    font-weight: bold; background: #1e293b; padding: 10px; border-radius: 8px;
+}
+.stat { color: #22c55e; }
+
+canvas { 
+    background: #000; border: 4px solid #334155; width: 100%; height: auto; 
+    box-shadow: 0 0 20px rgba(34, 197, 94, 0.1); border-radius: 8px;
+}
+
+/* D-PAD - High Response for Mobile */
+.dpad { margin-top: 20px; display: flex; flex-direction: column; align-items: center; }
+.mid { display: flex; gap: 25px; }
+.btn { 
+    width: 70px; height: 70px; background: #1e293b; color: #fff; border: none; 
+    border-radius: 15px; font-size: 1.8rem; display: flex; justify-content: center; 
+    align-items: center; box-shadow: 0 5px #020617; transition: 0.1s;
+}
+.btn:active { background: #334155; transform: translateY(3px); box-shadow: 0 2px #020617; }
+
+#restart { 
+    margin-top: 20px; padding: 12px 30px; background: #ef4444; border: none; 
+    border-radius: 8px; color: white; font-weight: bold; cursor: pointer; letter-spacing: 2px;
+}
+#restart:hover { background: #dc2626; }
